@@ -1,0 +1,57 @@
+body{
+    background: linear-gradient(135deg, #0C7779, #3BC1A8);
+    height: 100vh;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+.container{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin: 25vh;
+    padding: 30px 60px;
+    border-radius: 15px ;
+    backdrop-filter: blur(12px);
+  background-color: rgba(255, 255, 255, 0.2);
+   box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+h2{
+    color: white;
+    margin-bottom: 20px;
+}
+#progess{
+    width: 250px;
+    height: 15px;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+.bar{
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(to right,#00ffcc,#00ccff);
+    border-radius: 8px;
+    transition: width 0.3s ease;
+}
+#download{
+    padding: 12px 25px;
+    border: none;
+    border-radius: 20px;
+     background: linear-gradient(to right,#00ffcc,#00ccff);
+     font-weight: bold;
+     color: black;
+     cursor: pointer;
+     transition: 0.3s;
+}
+button:hover{
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+#percentage {
+    margin-top: 10px;
+    color: white;
+    font-size: 18px;
+}

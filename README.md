@@ -1,0 +1,2 @@
+# Download-Progress-Bar-Simulation-with-JavaScript
+An interactive download progress simulation built with HTML, CSS, and JavaScript. This project demonstrates DOM manipulation, event handling, and dynamic UI updates through a smooth animated progress bar, percentage indicator, and responsive button states, designed for beginners to practice front-end development skills using clean layout and modern
